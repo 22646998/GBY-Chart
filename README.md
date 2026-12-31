@@ -2,7 +2,7 @@
 
 调整内径，让同一组数据有两种表达。
 
-**[下载 GBY-Chart v0.1.10（ZIP）](https://github.com/22646998/GBY-Chart/raw/refs/heads/main/GBY-Chart-0.1.10.zip)**　·　适用于 macOS 上的 Sketch
+**[下载 GBY-Chart v0.1.10（ZIP）](https://github.com/22646998/GBY-Chart/releases/download/v0.1.10/GBY-Chart-0.1.10.zip)**　·　适用于 macOS 上的 Sketch
 
 ![GBY-Chart v0.1.10 的饼图与环形图面板与示例](preview.png)
 
