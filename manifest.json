@@ -1,0 +1,22 @@
+{
+  "name": "GBY-Chart",
+  "identifier": "local.gby.sketch.chart",
+  "version": "0.1.10",
+  "description": "在右侧调整内径、数据、配色与厚度，生成可编辑的饼图和环形图。",
+  "author": "GBY",
+  "icon": "icon.png",
+  "commands": [
+    {
+      "identifier": "chart.open",
+      "name": "立体饼图侧栏",
+      "script": "main.js",
+      "handler": "onRun"
+    }
+  ],
+  "menu": {
+    "title": "GBY-Chart",
+    "items": [
+      "chart.open"
+    ]
+  }
+}
