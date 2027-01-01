@@ -1,7 +1,7 @@
 {
   "name": "GBY-Chart",
   "identifier": "local.gby.sketch.chart",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "在右侧调整内径、数据、配色与厚度，生成可编辑的饼图和环形图。",
   "author": "GBY",
   "icon": "icon.png",
@@ -18,5 +18,7 @@
     "items": [
       "chart.open"
     ]
-  }
+  },
+  "appcast": "https://raw.githubusercontent.com/22646998/GBY-Chart/main/appcast.json",
+  "homepage": "https://github.com/22646998/GBY-Chart"
 }
