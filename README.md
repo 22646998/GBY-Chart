@@ -2,9 +2,9 @@
 
 调整内径，让同一组数据有两种表达。
 
-**[下载 GBY-Chart v0.1.11（ZIP）](https://github.com/22646998/GBY-Chart/releases/download/v0.1.11/GBY-Chart-0.1.11.zip)**　·　适用于 macOS 上的 Sketch
+**[下载 GBY-Chart v0.1.12（ZIP）](https://github.com/22646998/GBY-Chart/releases/download/v0.1.12/GBY-Chart-0.1.12.zip)**　·　适用于 macOS 上的 Sketch
 
-![GBY-Chart v0.1.11 · 饼图与环形图面板与示例](preview.png)
+![GBY-Chart v0.1.12 · 饼图与环形图面板与示例](preview.png)
 
 **支持二次编辑。** 扇区和文字可以在 Sketch 中分开修改。选中图表组后，可以更改数据、配色、厚度和内径，再原位更新。
 
@@ -14,9 +14,11 @@
 2. 双击 `GBY-Chart.sketchplugin`，在 Sketch 中确认安装。
 3. 打开 Sketch 的「插件」菜单，选择「GBY-Chart」中的「立体饼图侧栏」。
 
+选择「插件 → GBY-Chart → 关闭面板」可关闭这个插件的面板。双箭头可收起面板，其他插件和设计稿保持打开。
+
 ## 版本更新
 
-从 v0.1.11 起，Sketch 会根据[版本信息](appcast.json)检查更新，并在有新版时提示安装。使用早期版本的用户，请先手动安装一次本页的 ZIP。
+从 v0.1.12 起，Sketch 会根据[版本信息](appcast.json)检查更新，并在有新版时提示安装。使用早期版本的用户，请先手动安装一次本页的 ZIP。
 
 ## 使用
 
@@ -36,6 +38,6 @@
 python3 build.py
 ```
 
-生成的安装包位于 `dist/GBY-Chart-0.1.11.zip`。
+生成的安装包位于 `dist/GBY-Chart-0.1.12.zip`。
 
 构建时还会生成 dist/appcast.json。发布新版时，先将 ZIP 上传到对应的 GitHub Release，再用构建生成的 JSON 更新仓库根目录的 appcast.json。如果在自己的仓库发布，请同时修改 manifest.json 中的 homepage 和 appcast 地址。
